@@ -1,0 +1,2 @@
+# Welcome to the C-BISCUIT wiki!
+This is mostly a place for devs to make sense of the git workflow and read / contribute any gotchas, caveats, or quirks about the development process that haven't necessarily made it into an AAC tutorial yet. Enjoy!
