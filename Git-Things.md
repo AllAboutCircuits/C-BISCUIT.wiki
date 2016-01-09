@@ -1,0 +1,36 @@
+# Git Things
+
+<img src="https://imgs.xkcd.com/comics/git.png" title="If that doesn't fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of 'It's really pretty simple, just think of branches as...' and eventually you'll learn the commands that will fix everything." alt="Git">
+
+## Git Status
+
+`git status`
+
+Do this often and check your branches and commits.
+
+## Getting Code
+
+If your local repository is virginal and devoid of any code, just clone the repo:
+
+`git clone git@github.com:AllAboutCircuits/C-BISCUIT.git`
+
+Nuff said.
+
+If you want to update the code on your end checkout the right branch (`git checkout branch-name`) and do a `git pull` or somewhat equivalently, `git fetch` + `git merge`. You should do this before making changes to code so you don't get conflicts or duplicate someone else's work.
+
+## New Features (for people with write access)
+
+Don't develop anything on the master branch. That is the pristine and purdy place where all _Kid Tested, Dev Approved_ (TM) code goes. Instead, if you want to make a change or add a feature, create a new branch and check it out.
+
+`git checkout -b my-cool-new-feature`
+
+After doing your changes, commit them, push them, and then create a pull request to master on Github.
+
+```
+git commit -m "messages to tell peeps wut's up"
+git push -u origin branch-name # -u is a flag that tells git to push upstream
+```
+[Pull Request Page](https://github.com/AllAboutCircuits/C-BISCUIT/pull/new/master)
+
+Remember, don't do a `git merge` with master from the CLI. Pull requests let us approve changes as a group before they go live.
+
