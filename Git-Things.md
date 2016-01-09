@@ -34,3 +34,9 @@ git push -u origin branch-name # -u is a flag that tells git to push upstream
 
 Remember, don't do a `git merge` with master from the CLI. Pull requests let us approve changes as a group before they go live.
 
+Once everything is happily merged, you can delete your branch locally and remotely.
+
+```
+git branch -d branch-name     # local
+git push origin :branch-name  # remote
+```
