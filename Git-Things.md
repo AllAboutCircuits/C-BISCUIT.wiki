@@ -40,3 +40,8 @@ Once everything is happily merged, you can delete your branch locally and remote
 git branch -d branch-name     # local
 git push origin :branch-name  # remote
 ```
+
+## Creating Empty Branches
+This can be useful if you want to more strictly isolate your feature from other parts (so you don't accidentally work on something off-branch)
+
+http://bitflop.com/tutorials/how-to-create-a-new-and-empty-branch-in-git.html
