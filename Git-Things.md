@@ -45,3 +45,11 @@ git push origin :branch-name  # remote
 This can be useful if you want to more strictly isolate your feature from other parts (so you don't accidentally work on something off-branch)
 
 http://bitflop.com/tutorials/how-to-create-a-new-and-empty-branch-in-git.html
+
+## Remove Local Branches no Longer on Remote
+[From Stack Overflow](http://stackoverflow.com/questions/7726949/remove-branches-no-longer-on-remote)
+
+'''git branch -D $(git branch --merged)''' works by removing branches that have been merged.
+'''git remote prune origin''' will prune branches not on the remote.
+
+
