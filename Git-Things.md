@@ -50,4 +50,10 @@ http://bitflop.com/tutorials/how-to-create-a-new-and-empty-branch-in-git.html
 `git branch -D $(git branch --merged)` works by removing branches that have been merged.
 `git remote prune origin` will prune branches not on the remote.
 
+## Get right to the top level of any Git repository
+
+`cd $(git rev-parse --show-toplevel)`
+
+This could easily be wrapped into an alias like `git-root` in .bashrc.
+
 
